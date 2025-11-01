@@ -1,0 +1,69 @@
+[
+  {
+    "id": "SW-1045",
+    "customer_email": "leila.morgan@example.com",
+    "items": [
+      { "sku": "SW-CABLE-USB4", "name": "ThunderCharge USB4 Cable", "quantity": 1 },
+      { "sku": "SW-CASE-IPH15", "name": "ImpactShield Case - iPhone 15", "quantity": 1 }
+    ],
+    "status": "In transit",
+    "carrier": "UPS",
+    "tracking_number": "1Z999AA10123456784",
+    "estimated_delivery": "2025-11-05",
+    "last_update": "2025-11-02T18:25:00Z",
+    "shipping_address": "845 Market St, San Francisco, CA 94103"
+  },
+  {
+    "id": "SW-1099",
+    "customer_email": "leila.morgan@example.com",
+    "items": [
+      { "sku": "SW-MAG-DOCK", "name": "MagCharge Duo Dock", "quantity": 1 }
+    ],
+    "status": "Delivered",
+    "carrier": "FedEx",
+    "tracking_number": "777777777777",
+    "estimated_delivery": "2025-10-24",
+    "last_update": "2025-10-24T10:05:00Z",
+    "shipping_address": "845 Market St, San Francisco, CA 94103"
+  },
+  {
+    "id": "SW-0988",
+    "customer_email": "darius.noble@example.com",
+    "items": [
+      { "sku": "SW-SOLAR-BANK", "name": "SolarWave Power Bank", "quantity": 1 }
+    ],
+    "status": "Preparing for shipment",
+    "carrier": "USPS",
+    "tracking_number": null,
+    "estimated_delivery": "2025-11-08",
+    "last_update": "2025-11-02T15:10:00Z",
+    "shipping_address": "221 Crescent Ave, Los Angeles, CA 90012"
+  },
+  {
+    "id": "SW-1123",
+    "customer_email": "mina.cho@example.com",
+    "items": [
+      { "sku": "SW-AR-BAND", "name": "AirFlex Fitness Band", "quantity": 1 }
+    ],
+    "status": "Awaiting pickup at carrier",
+    "carrier": "UPS",
+    "tracking_number": "1Z999AA10123456785",
+    "estimated_delivery": "2025-11-07",
+    "last_update": "2025-11-02T12:00:00Z",
+    "shipping_address": "4245 24th Ave NE, Seattle, WA 98105"
+  },
+  {
+    "id": "SW-1124",
+    "customer_email": "mina.cho@example.com",
+    "items": [
+      { "sku": "SW-CARBON-CASE", "name": "CarbonFiber Case - Pixel 9", "quantity": 1 },
+      { "sku": "SW-FASTBRICK", "name": "65W FastBrick Charger", "quantity": 1 }
+    ],
+    "status": "Delivered",
+    "carrier": "DHL",
+    "tracking_number": "JD000225491234567890",
+    "estimated_delivery": "2025-10-28",
+    "last_update": "2025-10-28T09:42:00Z",
+    "shipping_address": "4245 24th Ave NE, Seattle, WA 98105"
+  }
+]

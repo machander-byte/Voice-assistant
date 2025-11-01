@@ -1,0 +1,47 @@
+[
+  {
+    "email": "leila.morgan@example.com",
+    "name": "Leila Morgan",
+    "loyalty_tier": "StellarWave Plus",
+    "phone": "+1-415-555-0144",
+    "preferred_language": "en-US",
+    "address": {
+      "line1": "845 Market St",
+      "city": "San Francisco",
+      "state": "CA",
+      "postal_code": "94103",
+      "country": "US"
+    },
+    "recent_orders": ["SW-1045", "SW-1099"]
+  },
+  {
+    "email": "darius.noble@example.com",
+    "name": "Darius Noble",
+    "loyalty_tier": "Standard",
+    "phone": "+1-213-555-0192",
+    "preferred_language": "en-US",
+    "address": {
+      "line1": "221 Crescent Ave",
+      "city": "Los Angeles",
+      "state": "CA",
+      "postal_code": "90012",
+      "country": "US"
+    },
+    "recent_orders": ["SW-0988"]
+  },
+  {
+    "email": "mina.cho@example.com",
+    "name": "Mina Cho",
+    "loyalty_tier": "StellarWave Plus",
+    "phone": "+1-206-555-0116",
+    "preferred_language": "en-US",
+    "address": {
+      "line1": "4245 24th Ave NE",
+      "city": "Seattle",
+      "state": "WA",
+      "postal_code": "98105",
+      "country": "US"
+    },
+    "recent_orders": ["SW-1123", "SW-1124"]
+  }
+]

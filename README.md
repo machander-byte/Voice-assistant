@@ -57,3 +57,6 @@ You can ship the experience as a static widget, a hosted Node API, or both:
 - If the LLM API key is missing, the UI posts a status banner and the fallback knowledge base remains active.
 - Support tickets accumulate in `data/tickets.json`; clear the file between demos if you want a fresh slate.
 
+  ## deployed link
+  https://aurora-voice-concierge.netlify.app/
+
